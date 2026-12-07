@@ -2,10 +2,8 @@
 
 An interactive, gamified portfolio space where artwork is hidden behind restoration puzzles that the viewer must actively solve to uncover each piece and view its project notes.
 
-![Digsite Map](demo/Digsite_Map.png)
-![Dirt Scraping Demo](demo/Scrape_Puzzle.gif) 
-![RGB Calibration Demo](demo/RGB_Calibration.gif)
-![Camera Refocusing Demo](demo/Camera_Refocusing.gif) 
+![Digsite Map](demo/Digsite_Map.png) ![Dirt Scraping Demo](demo/Scrape_Puzzle.gif) 
+![RGB Calibration Demo](demo/RGB_Calibration.gif) ![Camera Refocusing Demo](demo/Camera_Refocusing.gif) 
 
 ## Theme & Visuals
 
