@@ -1,6 +1,6 @@
 # Digfolio
 
-An interactive, gamified portfolio space where artwork is hidden behind restoration puzzles that the viewer must actively solve to uncover each piece and view its project notes.
+An interactive portfolio space where artwork is hidden behind restoration puzzles that the viewer must actively solve to uncover each piece and view its project notes.
 
 <img src="demo/Digsite_Map.png" alt="Digsite Map" width="400" /> <img src="demo/Scrape_Puzzle.gif" alt="Dirt Scraping Demo" width="400" />
 <img src="demo/RGB_Calibration.gif" alt="RGB Calibration Demo" width="400" /> <img src="demo/Camera_Refocusing.gif" alt="Camera Refocusing Demo" width="400" />
