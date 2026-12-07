@@ -25,10 +25,10 @@ Click any excavation pit on the top-down digsite map (`SECTOR A-1`, `SECTOR B-2`
    * Click and drag across the procedurally textured soil layer using the circular brush to erase sediment and reveal the artwork underneath.
    * Clearing at least **92%** of the dirt automatically snaps the remaining layer away and unlocks the piece.
 2. **Multi-Control RGB & Wave Calibration (`SECTOR B-2`):**
-   * Adjust three independent controls—**Red X-Shift**, **Blue Y-Shift**, and **Green Shear**—along with the `◀` / `▶` fine-tune nudge buttons.
+   * Adjust three independent controls, **Red X-Shift**, **Blue Y-Shift**, and **Green Shear**, along with the `◀` / `▶` fine-tune nudge buttons.
    * Align all channels within `±1` of `0` offset to snap the colors back together and unlock the piece.
 3. **Camera Refocusing Lens (`SECTOR C-3`):**
-   * Adjust two coupled dials—**Focal Depth (0–100mm)** (controlling blur) and **Aperture / Chroma** (controlling exposure washout and color fringing)—along with their `◀` / `▶` fine-tune buttons.
+   * Adjust two coupled dials, **Focal Depth (0–100mm)** (controlling blur) and **Aperture / Chroma** (controlling exposure washout and color fringing)-along with their `◀` / `▶` fine-tune buttons.
    * Judge sharpness visually without a progress bar, then click **CAPTURE SHUTTER** when both dials are calibrated within `±2` of their hidden targets to unlock the piece.
 
 ## Tech Stack
